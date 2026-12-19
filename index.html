@@ -1,0 +1,1077 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Квартиры в Белграде</title>
+<style>
+:root{--bg:#f6f6f4;--card:#fff;--fg:#1d1d1b;--mut:#6b6b66;--acc:#c2410c;--ok:#15803d;--okbg:#f0fdf4;--bad:#b91c1c;--badbg:#fef2f2}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--card:#22221f;--fg:#ecebe6;--mut:#9a9a92;--acc:#fb923c;--ok:#4ade80;--okbg:#14241a;--bad:#f87171;--badbg:#2a1616}}
+body{margin:0;padding:16px;background:var(--bg);color:var(--fg);font:14px/1.4 system-ui,sans-serif}
+h1{font-size:20px;margin:0 0 4px} .sub{color:var(--mut);margin-bottom:16px}
+.err{background:var(--badbg);border:1px solid var(--bad);border-radius:8px;padding:8px 12px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border-radius:10px;overflow:hidden;color:inherit;text-decoration:none;box-shadow:0 1px 3px #0002}
+.card.new{outline:2px solid var(--acc)}
+.card.cheap{outline:3px solid var(--ok);background:var(--okbg)} .card.cheap .price small{color:var(--ok);font-weight:700}
+.card.dear{outline:3px solid var(--bad);background:var(--badbg)} .card.dear .price small{color:var(--bad);font-weight:700}
+.badge.tier{left:auto;right:8px} .badge.cheap-b{background:var(--ok)} .badge.dear-b{background:var(--bad)}
+.img{height:170px;background:#8883 center/cover;position:relative}
+.tl{position:absolute;top:8px;left:8px;display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.tl .badge{position:static}
+.duplex{display:flex;align-items:center;gap:5px;padding:4px 9px 4px 5px;border-radius:8px;background:#7c3aede6;color:#fff;font-size:12px}
+.duplex svg{display:block}
+.badge{position:absolute;top:8px;left:8px;background:var(--acc);color:#fff;font-weight:700;font-size:11px;padding:2px 7px;border-radius:4px}
+.body{padding:10px 12px} .price{font-size:18px;font-weight:700} .price small{font-weight:400;color:var(--mut);font-size:12px}
+.meta,.foot{color:var(--mut);font-size:12px} .floor{font-size:13px;font-weight:600;margin-top:2px}
+.also{margin-top:4px;color:var(--fg)} .dupe{text-decoration:underline;cursor:pointer;font-weight:600;margin-right:6px}
+.lift{position:absolute;right:8px;bottom:8px;display:flex;align-items:center;gap:4px;padding:4px 8px 4px 5px;
+  border-radius:8px;background:#1d4ed8e6;color:#fff;font-size:12px} .lift svg{display:block}
+.fl-ov{position:absolute;left:8px;bottom:8px;display:flex;align-items:center;gap:6px;padding:4px 9px 4px 5px;
+  border-radius:8px;background:#000b;color:#fff;font-size:12px} .fl-ov svg{display:block} .place{font-weight:600;margin:4px 0}
+.title{font-size:13px;margin-bottom:6px;font-style:italic;color:var(--mut)}
+.days{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.days button{font:inherit;padding:5px 11px;border-radius:16px;border:1px solid var(--mut);background:var(--card);color:var(--fg);cursor:pointer}
+.days button small{color:var(--mut)} .days button.on{background:var(--acc);border-color:var(--acc);color:#fff} .days button.on small{color:#fffc}
+.card[hidden]{display:none}
+</style></head><body>
+
+<h1>Квартиры на продажу в Белграде — от дешёвых к дорогим</h1>
+<div class="sub"><span id="cnt">72 объявл.</span><span id="tiers"></span> · загружено 2026-12-19 11:05
+ · фильтры: --days 7 --limit 0 --sort price --max-price 250000 --max-price-m2 4000 --district stari grad --district savski venac --district banovo brdo</div>
+<div id="days" class="days" data-open="2026-12-19"><button data-day="2026-12-19">Сегодня <small>0</small></button><button data-day="2026-12-18">Вчера <small>8</small></button><button data-day="2026-12-17">чт 17.12 <small>19</small></button><button data-day="2026-12-16">ср 16.12 <small>11</small></button><button data-day="2026-12-15">вт 15.12 <small>12</small></button><button data-day="2026-12-14">пн 14.12 <small>17</small></button><button data-day="2026-12-13">вс 13.12 <small>5</small></button><button data-day="all">Все 7 дн. <small>72</small></button></div>
+<div id="empty" class="sub" hidden>За этот день объявлений нет.</div>
+<div class="grid"><a class="card" data-day="2026-12-17" data-ppm="2770.8333333333335" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/uknjizena-garsonjera-na-banovom-brdu/5425647949727" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261109/m/uknjizena-garsonjera-na-banovom-brdu-5425647949727-71817595642.jpg')"><div class="tl"></div><span class="fl-ov fl-basement"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#facc15" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Подвал</b></span></div>
+  <div class="body">
+    <div class="price">66 500 € <small>2 771 €/м²</small></div>
+    <div class="meta">24 м² · 1-комн.</div>
+    <div class="floor">🏢 Подвал из 5</div>
+    <div class="place">Čukarica, Banovo brdo, Toše Jovanovića</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Uknjižena garsonjera na Banovom Brdu</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-16" data-ppm="3769.230769230769" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/centar-gavrila-principa-sjajna-investicija/5425645417804" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/250407/m/centar-gavrila-principa-sjajna-investicija-5425645417804-71811322915.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">98 000 € <small>3 769 €/м²</small></div>
+    <div class="meta">26 м² · студия</div>
+    <div class="floor">🏢 Партер из 6</div>
+    <div class="place">Savski venac, Savski trg - Pristanište, Gavrila Principa</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Centar, Gavrila Principa, sjajna investicija</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-16</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="2325.3488372093025" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/odlicna-investicija-u-strogom-centru-id11680/5425645813181" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261115/m/odlicna-investicija-u-strogom-centru-id11680-5425645813181-71817705508.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">99 990 € <small>2 325 €/м²</small></div>
+    <div class="meta">43 м² · 2-комн.</div>
+    <div class="floor">🏢 Низк. партер из 6</div>
+    <div class="place">Savski venac, Palata pravde, Savska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Odlična investicija u strogom centru ID#11680</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-16" data-ppm="2325.3488372093025" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/centar-savska-2-5-43-m2-bez-terase-sut-od-vi/5425645910984" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260116/m/centar-savska-2-5-43-m2-bez-terase-pr-od-vi-5425645910984-71814375650.jpg')"><div class="tl"></div><span class="fl-ov fl-basement"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#facc15" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Подвал</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">99 990 € <small>2 325 €/м²</small></div>
+    <div class="meta">43 м² · 2.5-комн.</div>
+    <div class="floor">🏢 Подвал из 6</div>
+    <div class="place">Savski venac, Centar, Savska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Centar, Savska, 2.5, 43 m2, bez terase, SUT od VI</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-16</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="3500.0" href="https://www.4zida.rs/prodaja-stanova/dorcol-stari-grad-opstina-beograd/jednosoban-stan/6b1fc4e0b523deadcb09c8bb" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/-S2yVWO7B9kwZow1S5g9YNH7mdIY35LBborliKa-XUY/rs:fill:380:0:0/bG9jYWw6Ly8vNmIxZmM0ZTBiNTIzZGVhZGNiMDljOGJiL2ViODI5OWU1YTU.jpeg')"><div class="tl"></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span></div>
+  <div class="body">
+    <div class="price">105 000 € <small>3 500 €/м²</small></div>
+    <div class="meta">30 м² · 1-комн.</div>
+    <div class="floor">🏢 Этаж 1 из 1</div>
+    <div class="place">Dorćol, Stari Grad</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Jednosoban stan na prodaju, Knez-Miletina, 105.000€, 30m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-14 17:28<div class="also">то же объявление ещё на: <span class="dupe" role="link" tabindex="0" onclick="event.preventDefault();event.stopPropagation();window.open('https://www.halooglasi.com/nekretnine/prodaja-stanova/garsonjera-u-prizemlju-stari-grad-gundulicev/5425647993403','_blank','noopener')">halooglasi ↗</span></div></div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="3758.6206896551726" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/dvorisni-stan-kod-bajlonijeve-pijace/5425648122564" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/dvorisni-stan-kod-bajlonijeve-pijace-5425648122564-71817993670.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">109 000 € <small>3 759 €/м²</small></div>
+    <div class="meta">29 м² · 1-комн.</div>
+    <div class="floor">🏢 Партер</div>
+    <div class="place">Stari grad, Bajlonijeva pijaca, Budimska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvorisni stan kod Bajlonijeve pijace.</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="3830.0" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/odlicna-investicija-uknjizen/5425647977709" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/tasmajdan-investicija-za-renoviranje-5425647977709-71817669858.jpg')"><div class="tl"></div><span class="fl-ov fl-basement"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#facc15" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Подвал</b></span></div>
+  <div class="body">
+    <div class="price">114 900 € <small>3 830 €/м²</small></div>
+    <div class="meta">30 м² · 1-комн.</div>
+    <div class="floor">🏢 Подвал из 4</div>
+    <div class="place">Stari grad, Centar, Ilije Garašanina</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Odlična investicija, uknjižen</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14</div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="2613.6363636363635" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/autokomanda-2s-salonac-id15136/5425647165378" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261115/m/autokomanda-2s-salonac-id15136-5425647165378-71817700540.jpg')"><div class="tl"></div><span class="fl-ov fl-basement"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#facc15" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Подвал</b></span></div>
+  <div class="body">
+    <div class="price">115 000 € <small>2 614 €/м²</small></div>
+    <div class="meta">44 м² · 2-комн.</div>
+    <div class="floor">🏢 Подвал из 2</div>
+    <div class="place">Savski venac, Autokomanda, Prilepska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Autokomanda, 2s salonac ID#15136</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-15</div>
+  </div></a><a class="card" data-day="2026-12-16" data-ppm="2950.0" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/banovo-brdo-pozeska---uknjizeno/5425647886311" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261027/m/banovo-brdo-pozeska---uknjizeno-5425647886311-71817452760.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div></div>
+  <div class="body">
+    <div class="price">118 000 € <small>2 950 €/м²</small></div>
+    <div class="meta">40 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 5 из 6</div>
+    <div class="place">Čukarica, Banovo brdo, Požeška</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Banovo brdo, Požeška - uknjiženo</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-16</div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="2309.090909090909" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/odlicna-prilika-55m2-uknjizen/5425647383616" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261118/m/odlicna-prilika-55m2-uknjizen-5425647383616-71817744549.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">127 000 € <small>2 309 €/м²</small></div>
+    <div class="meta">55 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 2 из 3</div>
+    <div class="place">Čukarica, Banovo brdo, Udbinska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Odlična prilika, 55m2, uknjižen</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-15</div>
+  </div></a><a class="card" data-day="2026-12-18" data-ppm="3333.3333333333335" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/botanicka-basta-djz-vasingtona-1-0-39-80m2/5425646142284" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/botanicka-basta-djz-vasingtona-1-0-39-80m2-5425646142284-71818020821.jpg')"><div class="tl"></div><span class="fl-ov fl-basement"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#facc15" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Подвал</b></span></div>
+  <div class="body">
+    <div class="price">130 000 € <small>3 333 €/м²</small></div>
+    <div class="meta">39 м² · 1-комн.</div>
+    <div class="floor">🏢 Подвал из 5</div>
+    <div class="place">Stari grad, Takovska, Džordža Vašingtona</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Botanička bašta, Đž.Vašingtona, 1.0, 39.80m2</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-18</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="3421.0526315789475" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/pozeska-renoviran-jednoiposoban/5425648134850" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/pozeska-renoviran-jednoiposoban-5425648134850-71818021136.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">130 000 € <small>3 421 €/м²</small></div>
+    <div class="meta">38 м² · 1.5-комн.</div>
+    <div class="floor">🏢 Низк. партер из 5</div>
+    <div class="place">Čukarica, Banovo brdo, Požeška</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Požeška, renoviran jednoiposoban</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="4000.0" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/prodajemo-jednoiposoban-stan-centar-33m/5425646150913" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260410/m/prodajemo-jednoiposoban-stan-centar-33m-5425646150913-71815371637.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">132 000 € <small>4 000 €/м²</small></div>
+    <div class="meta">33 м² · 1.5-комн.</div>
+    <div class="floor">🏢 Этаж не указан</div>
+    <div class="place">Stari grad, Centar, ZMAJ JOVINA</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Prodajemo jednoiposoban stan, Centar, 33m²</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="3552.6315789473683" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/prodajem-jednosoban-stan-na-banovom-brdu-poze/5425648134700" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/prodajem-jednosoban-stan-na-banovom-brdu-poze-5425648134700-71818018097.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">135 000 € <small>3 553 €/м²</small></div>
+    <div class="meta">38 м² · 1.5-комн.</div>
+    <div class="floor">🏢 Этаж 3 из 4</div>
+    <div class="place">Čukarica, Banovo brdo, Požeška</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Prodajem jednosoban stan na Banovom brdu, Pozeska</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="3729.7297297297296" href="https://www.4zida.rs/prodaja-stanova/stadion-partizana-savski-venac-beograd/dvosoban-stan/6b1efd91220a6385660fcebd" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/OdKC7OS2uanOpiFwkyct8o2BS9yGTsc0BAAhFpwFbtE/rs:fill:380:0:0/bG9jYWw6Ly8vNmIxZWZkOTEyMjBhNjM4NTY2MGZjZWJkL2Y2Njg5ZWQ3YTU.jpeg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">138 000 € <small>3 730 €/м²</small></div>
+    <div class="meta">37 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 0 из 2</div>
+    <div class="place">Stadion Partizana, Savski Venac</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvosoban stan na prodaju, Stadion Partizana, 138.000€, 37m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-14 03:18<div class="also">то же объявление ещё на: <span class="dupe" role="link" tabindex="0" onclick="event.preventDefault();event.stopPropagation();window.open('https://www.halooglasi.com/nekretnine/prodaja-stanova/odlican-2-0-stan-autokomanda-sa-namestajem/5425648130269','_blank','noopener')">halooglasi ↗</span></div></div>
+  </div></a><a class="card" data-day="2026-12-13" data-ppm="1881.578947368421" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/top-ponuda---dupleks-76m-odlicna-investicija/5425648130802" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261213/m/top-ponuda---dupleks-76m-odlicna-investicija-5425648130802-71818013162.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div></div>
+  <div class="body">
+    <div class="price">143 000 € <small>1 882 €/м²</small></div>
+    <div class="meta">76 м² · 4-комн.</div>
+    <div class="floor">🏢 Этаж 5 из 6</div>
+    <div class="place">Čukarica, Banovo brdo, Lješka</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">TOP ponuda - Dupleks 76m², odlična investicija </div>
+    <div class="foot">halooglasi · опубликовано 2026-12-13</div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="3500.0" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/stadion-jna-42m2-vpr/5425648102443" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261207/m/stadion-jna-42m2-vpr-5425648102443-71817951133.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">147 000 € <small>3 500 €/м²</small></div>
+    <div class="meta">42 м² · 2.5-комн.</div>
+    <div class="floor">🏢 Выс. партер из 4</div>
+    <div class="place">Savski venac, Stadion Partizana, Oblakovska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Stadion JNA, 42m2, vpr</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-15</div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="3333.3333333333335" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/renoviran-stan-sa-privatnim-dvoristem-i-parki/5425647821697" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261014/m/renoviran-stan-sa-privatnim-dvoristem-i-parki-5425647821697-71817322915.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">150 000 € <small>3 333 €/м²</small></div>
+    <div class="meta">45 м² · 2-комн.</div>
+    <div class="floor">🏢 Партер из 2</div>
+    <div class="place">Čukarica, Banovo brdo</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Renoviran stan sa privatnim dvorištem i parking me</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-15</div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="3534.8837209302324" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/dvoiposoban-stan-na-banovom-brdu-43m2/5425647821696" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261014/m/dvoiposoban-stan-na-banovom-brdu-43m2-5425647821696-71817322905.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">152 000 € <small>3 535 €/м²</small></div>
+    <div class="meta">43 м² · 2.5-комн.</div>
+    <div class="floor">🏢 Партер из 4</div>
+    <div class="place">Čukarica, Banovo brdo</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvoiposoban stan na Banovom Brdu, 43m2</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-15</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="4000.0" href="https://www.4zida.rs/prodaja-stanova/banovo-brdo-cukarica-opstina-beograd/jednoiposoban-stan/6b1f8ca530c9775be900b3f3" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/-dHlp7g5daiKvu9uPaPAka11yVW1Ng_QTxxP0rx80F0/rs:fill:380:0:0/bG9jYWw6Ly8vNmIxZjhjYTUzMGM5Nzc1YmU5MDBiM2YzLzU2NmMwZjVkNWU.jpeg')"><div class="tl"></div><span class="fl-ov fl-basement"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#facc15" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Подвал</b></span></div>
+  <div class="body">
+    <div class="price">152 000 € <small>4 000 €/м²</small></div>
+    <div class="meta">38 м² · 1.5-комн.</div>
+    <div class="floor">🏢 Этаж −1 из 3</div>
+    <div class="place">Banovo Brdo, Čukarica</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Jednoiposoban stan na prodaju, Udbinska 1, 152.000€, 38m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-14 13:28</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="3999.9999999999995" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/novogradnja-banovo-brdo-udbinska-1/5425648134668" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/novogradnja-banovo-brdo-udbinska-1-5425648134668-71818015279.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">158 240 € <small>4 000 €/м²</small></div>
+    <div class="meta">39.56 м² · 1.5-комн.</div>
+    <div class="floor">🏢 Этаж 3</div>
+    <div class="place">Čukarica, Banovo brdo, Udbinska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Novogradnja, Banovo brdo, Udbinska 1</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="2839.285714285714" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/dve-spavace-sobe-visoko-prizemlje-podrum-od-2/5425647649132" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260908/m/dve-spavace-sobe-visoko-prizemlje-podrum-od-2-5425647649132-71816956023.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">159 000 € <small>2 839 €/м²</small></div>
+    <div class="meta">56 м² · 2.5-комн.</div>
+    <div class="floor">🏢 Выс. партер из 2</div>
+    <div class="place">Čukarica, Banovo brdo</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dve spavaće sobe, visoko prizemlje, podrum od 25m2</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14</div>
+  </div></a><a class="card" data-day="2026-12-18" data-ppm="3543.478260869565" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/dorcol-cara-dusana-dvosoban-stan/5425647274808" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260817/m/dorcol-cara-dusana-dvosoban-stan-5425647274808-71816719273.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">163 000 € <small>3 543 €/м²</small></div>
+    <div class="meta">46 м² · 2-комн.</div>
+    <div class="floor">🏢 Партер из 2</div>
+    <div class="place">Stari grad, Dorćol, Cara Dušana</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dorćol, Cara Dušana, dvosoban stan</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-18</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="3437.5" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/odlican-2-0-u-parku---banovo-brdo/5425648027792" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261123/m/odlican-2-0-u-parku---banovo-brdo-5425648027792-71817794370.jpg')"><div class="tl"></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span></div>
+  <div class="body">
+    <div class="price">165 000 € <small>3 438 €/м²</small></div>
+    <div class="meta">48 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 2 из 2</div>
+    <div class="place">Čukarica, Banovo brdo, Steve Todorovića</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Odličan 2.0 u parku - Banovo Brdo</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14<div class="also">то же объявление ещё на: <span class="dupe" role="link" tabindex="0" onclick="event.preventDefault();event.stopPropagation();window.open('https://www.halooglasi.com/nekretnine/prodaja-stanova/dvosoban-stan-na-odlicnoj-lokaciji-golf-nasel/5425647979608','_blank','noopener')">halooglasi ↗</span></div></div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="3514.148936170213" href="https://www.4zida.rs/prodaja-stanova/banovo-brdo-cukarica-opstina-beograd/jednoiposoban-stan/6b23b7c4820bcc5950075be5" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/ugAjRmPcv4g-NyKp-HdfJIVVQmrDSrxK1HS_VSwFec0/rs:fill:380:0:0/bG9jYWw6Ly8vNmIyM2I3YzQ4MjBiY2M1OTUwMDc1YmU1LzhiNzlkYTg3Mzc.jpeg')"><div class="tl"></div><span class="fl-ov fl-basement"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#facc15" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Подвал</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">165 165 € <small>3 514 €/м²</small></div>
+    <div class="meta">47 м² · 1.5-комн.</div>
+    <div class="floor">🏢 Этаж −1 из 3</div>
+    <div class="place">Banovo Brdo, Čukarica</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Jednoiposoban stan na prodaju, Vidakovićeva, 165.165€, 47m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-17 17:21</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="3863.6363636363635" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/banovo-brdo-1-5-stan-id16378/5425647694932" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261115/m/banovo-brdo-1-5-stan-id16378-5425647694932-71817696738.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">170 000 € <small>3 864 €/м²</small></div>
+    <div class="meta">44 м² · 1.5-комн.</div>
+    <div class="floor">🏢 Этаж 2 из 4</div>
+    <div class="place">Čukarica, Banovo brdo, Kraljice Katarine</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Banovo brdo, 1.5 stan ID#16378</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="3953.4883720930234" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/banovo-brdo-pozeska-okrenut-ka-parku/5425648064194" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261130/m/banovo-brdo-pozeska-5425648064194-71817868811.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">170 000 € <small>3 953 €/м²</small></div>
+    <div class="meta">43 м² · 1.5-комн.</div>
+    <div class="floor">🏢 Этаж 2 из 5</div>
+    <div class="place">Čukarica, Banovo brdo, Požeška</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Banovo brdo | Požeška | okrenut ka parku</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-15</div>
+  </div></a><a class="card" data-day="2026-12-13" data-ppm="3478.5714285714284" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/cukarica-banovo-brdo---karposeva/5425647520178" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260812/m/cukarica-banovo-brdo---karposeva-5425647520178-71816675291.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">170 450 € <small>3 479 €/м²</small></div>
+    <div class="meta">49 м² · 2-комн.</div>
+    <div class="floor">🏢 Выс. партер из 4</div>
+    <div class="place">Čukarica, Banovo brdo, Karpoševa</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Čukarica, Banovo brdo - Karpoševa</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-13</div>
+  </div></a><a class="card" data-day="2026-12-18" data-ppm="3431.372549019608" href="https://www.4zida.rs/prodaja-stanova/banovo-brdo-cukarica-opstina-beograd/dvoiposoban-stan/6b253ebe0414f968f404ea8b" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/Qv8ea_EwVhYr3ySsVm2Btu6mTJM0DcH2uVKCoPtnrns/rs:fill:380:0:0/bG9jYWw6Ly8vNmIyNTNlYmUwNDE0Zjk2OGY0MDRlYThiLzA5MWEzZWQwODA.jpeg')"><div class="tl"></div><span class="fl-ov fl-basement"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#facc15" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Подвал</b></span></div>
+  <div class="body">
+    <div class="price">175 000 € <small>3 431 €/м²</small></div>
+    <div class="meta">51 м² · 2.5-комн.</div>
+    <div class="floor">🏢 Этаж −1 из 2</div>
+    <div class="place">Banovo Brdo, Čukarica</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvoiposoban stan na prodaju, Trebevićka, 175.000€, 51m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-18 21:10</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="2739.511584220413" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/centar-visnjiceva-64m-odlicna-investicija/5425647786230" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261006/m/centar-visnjiceva-64m-odlicna-investicija-5425647786230-71817248682.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">175 000 € <small>2 740 €/м²</small></div>
+    <div class="meta">63.88 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 1 из 6</div>
+    <div class="place">Stari grad, Studentski trg, Višnjićeva</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Centar,Visnjiceva, 64m odlicna investicija</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-13" data-ppm="2868.8524590163934" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/sredjen-stan---u-centru-grada-id4336/5425647816571" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261013/m/sredjen-stan---u-centru-grada-id4336-5425647816571-71817312978.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">175 000 € <small>2 869 €/м²</small></div>
+    <div class="meta">61 м² · 3-комн.</div>
+    <div class="floor">🏢 Партер из 1</div>
+    <div class="place">Stari grad, Dorćol, Solunska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Sređen stan - u centru grada ID#4336</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-13</div>
+  </div></a><a class="card" data-day="2026-12-18" data-ppm="3729.1666666666665" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/banovo-brdo---pozeska-dvoiposoban-48-m-1-sp/5425648083152" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261205/m/banovo-brdo---pozeska-dvoiposoban-48-m-1-sp-5425648083152-71817929933.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">179 000 € <small>3 729 €/м²</small></div>
+    <div class="meta">48 м² · 2.5-комн.</div>
+    <div class="floor">🏢 Этаж 1 из 3</div>
+    <div class="place">Čukarica, Banovo brdo, Požeška</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Banovo Brdo - Požeška | Dvoiposoban 48 m² | 1. sp</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-18</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="3519.607843137255" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/banovo-brdo-petra-lekovica-duplex/5425646814871" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260225/m/banovo-brdo-petra-lekovica-duplex-5425646814871-71814845789.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">179 500 € <small>3 520 €/м²</small></div>
+    <div class="meta">51 м² · 2.5-комн.</div>
+    <div class="floor">🏢 Этаж 6 из 6</div>
+    <div class="place">Čukarica, Banovo brdo, Petra Lekovića</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Banovo brdo, Petra Lekovića, duplex</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="3270.909090909091" href="https://www.4zida.rs/prodaja-stanova/banovo-brdo-cukarica-opstina-beograd/dvosoban-stan/6b215a99c3af809f840ff01d" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/Y4rtvztzb2cvoddJ-OOJtynakLgvX_RLcK0YaZVWBsk/rs:fill:380:0:0/bG9jYWw6Ly8vNmIyMTVhOTljM2FmODA5Zjg0MGZmMDFkLzU2NTAzOGZjMWI.jpeg')"><div class="tl"></div><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">179 900 € <small>3 271 €/м²</small></div>
+    <div class="meta">55 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 2 из 6</div>
+    <div class="place">Banovo Brdo, Čukarica</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvosoban stan na prodaju, Banovo Brdo, 179.900€, 55m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-15 22:19<div class="also">то же объявление ещё на: <span class="dupe" role="link" tabindex="0" onclick="event.preventDefault();event.stopPropagation();window.open('https://www.halooglasi.com/nekretnine/prodaja-stanova/nikolaja-gogolja-2-0-55m2-26-odmah-useljiv/5425648142142','_blank','noopener')">halooglasi ↗</span></div></div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="3331.4814814814813" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/funkcionalan-duplex-na-odlicnoj-lokaciji-id11/5425647684681" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261115/m/funkcionalan-duplex-na-odlicnoj-lokaciji-id11-5425647684681-71817705963.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">179 900 € <small>3 331 €/м²</small></div>
+    <div class="meta">54 м² · 2.5-комн.</div>
+    <div class="floor">🏢 Этаж 7 из 8</div>
+    <div class="place">Čukarica, Banovo brdo, Toše Jovanovića</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Funkcionalan duplex, na odličnoj lokaciji ID#11227</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-15</div>
+  </div></a><a class="card" data-day="2026-12-18" data-ppm="3333.3333333333335" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/banovo-brdo---pozeska---uknjizen--2-0/5425647996053" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261117/m/banovi-brdo---pozeska---uknjizen--2-0-5425647996053-71817734937.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">180 000 € <small>3 333 €/м²</small></div>
+    <div class="meta">54 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 2 из 5</div>
+    <div class="place">Čukarica, Banovo brdo</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Banovo brdo - Požeška - uknjižen -2.0</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-18</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="3523.7735849056603" href="https://www.4zida.rs/prodaja-stanova/banovo-brdo-cukarica-opstina-beograd/dvosoban-stan/6b23c92600137a1b7406a6a5" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/fBeeWKteHRNhcR4_wLf3P5SIJ9gc8BDKUU6z0GLdnts/rs:fill:380:0:0/bG9jYWw6Ly8vNmIyM2M5MjYwMDEzN2ExYjc0MDZhNmE1LzczZTczMDg5ZTM.jpeg')"><div class="tl"></div><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">186 760 € <small>3 524 €/м²</small></div>
+    <div class="meta">53 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 1 из 4</div>
+    <div class="place">Banovo Brdo, Čukarica</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvosoban stan na prodaju, Vidakovićeva, 186.760€, 53m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-17 18:36<div class="also">то же объявление ещё на: <span class="dupe" role="link" tabindex="0" onclick="event.preventDefault();event.stopPropagation();window.open('https://www.halooglasi.com/nekretnine/prodaja-stanova/lux-2-0/5425647993984','_blank','noopener')">halooglasi ↗</span> <span class="dupe" role="link" tabindex="0" onclick="event.preventDefault();event.stopPropagation();window.open('https://www.halooglasi.com/nekretnine/prodaja-stanova/cukarica-banovo-brdo---karposeva/5425647513984','_blank','noopener')">halooglasi ↗</span></div></div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="3490.909090909091" href="https://www.4zida.rs/prodaja-stanova/banovo-brdo-cukarica-opstina-beograd/dvosoban-stan/6b2125e76062a3fe97063016" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/noLlTD7DkurYBZYv_Hn2TgYrj8I2SLpJv2cA_Ywifs0/rs:fill:380:0:0/bG9jYWw6Ly8vNmIyMTI1ZTc2MDYyYTNmZTk3MDYzMDE2LzlmMjViMzhjNDk.jpeg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">192 000 € <small>3 491 €/м²</small></div>
+    <div class="meta">55 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж не указан</div>
+    <div class="place">Banovo Brdo, Čukarica</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvosoban stan na prodaju, Banovo Brdo, 192.000€, 55m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-15 18:35</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="3500.0" href="https://www.4zida.rs/prodaja-stanova/banovo-brdo-cukarica-opstina-beograd/dvoiposoban-stan/6b1ffa09fcf9efc7860dacb7" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/CWBpL2s9-tOfYKHmto8YpR_GZIZ3Js2m3yPxwBQzNA0/rs:fill:380:0:0/bG9jYWw6Ly8vNmIxZmZhMDlmY2Y5ZWZjNzg2MGRhY2I3LzhmODQyNjFjNzU.jpeg')"><div class="tl"></div><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">192 500 € <small>3 500 €/м²</small></div>
+    <div class="meta">55 м² · 2.5-комн.</div>
+    <div class="floor">🏢 Этаж 6 из 7</div>
+    <div class="place">Banovo Brdo, Čukarica</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvoiposoban stan na prodaju, Banovo Brdo, 192.500€, 55m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-14 21:15<div class="also">то же объявление ещё на: <span class="dupe" role="link" tabindex="0" onclick="event.preventDefault();event.stopPropagation();window.open('https://www.halooglasi.com/nekretnine/prodaja-stanova/namesten-2-5-stan-na-banovom-brdu-55m2/5425648136509','_blank','noopener')">halooglasi ↗</span></div></div>
+  </div></a><a class="card" data-day="2026-12-18" data-ppm="3650.0" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/ekskluzivna-prodaja-stana-banovo-brdo/5425646340638" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/251114/m/ekskluzivna-prodaja-stanova-banovo-brdo-5425646340638-71813716413.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">197 465 € <small>3 650 €/м²</small></div>
+    <div class="meta">54.1 м² · 2-комн.</div>
+    <div class="floor">🏢 Партер из 3</div>
+    <div class="place">Čukarica, Banovo brdo, Žarka Vukovića Pucara</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Ekskluzivna prodaja stana Banovo brdo</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-18</div>
+  </div></a><a class="card" data-day="2026-12-16" data-ppm="3000.0" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/prodaja-stana-gavrila-principa/5425646181614" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260219/m/prodaja-stana-gavrila-principa-5425646181614-71814770662.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">198 000 € <small>3 000 €/м²</small></div>
+    <div class="meta">66 м² · 4-комн.</div>
+    <div class="floor">🏢 Партер</div>
+    <div class="place">Savski venac, Gavrila Principa, Gavrila Principa</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Prodaja stana Gavrila Principa</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-16</div>
+  </div></a><a class="card" data-day="2026-12-16" data-ppm="3209.6774193548385" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/ljeska-banovo-brdo-cukarica/5425647975959" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/ljeska-banovo-brdo-cukarica-5425647975959-71817670480.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">199 000 € <small>3 210 €/м²</small></div>
+    <div class="meta">62 м² · 2.5-комн.</div>
+    <div class="floor">🏢 Этаж 2 из 5</div>
+    <div class="place">Čukarica, Banovo brdo, Lješka</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Lješka, Banovo brdo, Čukarica</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-16</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="3056.969696969697" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/divna-zgrada---kvalitet-pre-svega---useljiv-s/5425647937651" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261106/m/divna-zgrada---kvalitet-pre-svega---useljiv-s-5425647937651-71817571375.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">201 760 € <small>3 057 €/м²</small></div>
+    <div class="meta">66 м² · 2-комн.</div>
+    <div class="floor">🏢 Выс. партер из 4</div>
+    <div class="place">Čukarica, Banovo brdo, Vidakovićeva</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Divna zgrada - kvalitet pre svega - useljiv stan</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="3950.0" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/sime-lozanica-01-dedinje-miran-kraj-uknjizen/5425647998751" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261117/m/sime-lozanica-01-dedinje-miran-kraj-uknjizen-5425647998751-71817738130.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">205 400 € <small>3 950 €/м²</small></div>
+    <div class="meta">52 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 2 из 4</div>
+    <div class="place">Savski venac, Dedinje</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Sime Lozanića 01 | Dedinje | Miran kraj | Uknjižen</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="2450.0" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/dorcol-84m2-eg/5425645169223" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/250124/m/dorcol-84m2-pst-eg-5425645169223-71810597668.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">205 800 € <small>2 450 €/м²</small></div>
+    <div class="meta">84 м² · 4-комн.</div>
+    <div class="floor">🏢 Этаж не указан</div>
+    <div class="place">Stari grad, Dorćol, Braće Baruh</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dorćol, 84m2, eg</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-15</div>
+  </div></a><a class="card" data-day="2026-12-18" data-ppm="3568.9655172413795" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/savski-venac-centar-admirala-geprata-58m2-id4/5425647431409" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260720/m/savski-venac-centar-admirala-geprata-58m2-id4-5425647431409-71816447953.jpg')"><div class="tl"></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span></div>
+  <div class="body">
+    <div class="price">207 000 € <small>3 569 €/м²</small></div>
+    <div class="meta">58 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 3 из 3</div>
+    <div class="place">Savski venac, Centar, Admirala Geprata</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Savski venac, centar, Admirala Geprata, 58m2 ID#41</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-18</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="3370.967741935484" href="https://www.4zida.rs/prodaja-stanova/banovo-brdo-cukarica-opstina-beograd/dvosoban-stan/6b23e62a685004ce18052f0d" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/7BcmoLyhCdEmTx3ZFH-GlucwDOD9KxzsPAbFtBi__OA/rs:fill:380:0:0/bG9jYWw6Ly8vNmIyM2U2MmE2ODUwMDRjZTE4MDUyZjBkLzViZmQ0OWM3ZDE.jpeg')"><div class="tl"></div><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">209 000 € <small>3 371 €/м²</small></div>
+    <div class="meta">62 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 5 из 8</div>
+    <div class="place">Banovo Brdo, Čukarica</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvosoban stan na prodaju, Požeška, 209.000€, 62m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-17 20:39<div class="also">то же объявление ещё на: <span class="dupe" role="link" tabindex="0" onclick="event.preventDefault();event.stopPropagation();window.open('https://www.halooglasi.com/nekretnine/prodaja-stanova/cukarica-banovo-brdo-pozeska-62m2t/5425648149661','_blank','noopener')">halooglasi ↗</span></div></div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="3317.4603174603176" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/banovo-brdo-centar-uknjizen/5425648045299" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261126/m/banovo-brdo-centar-uknjizen-5425648045299-71817831654.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">209 000 € <small>3 317 €/м²</small></div>
+    <div class="meta">63 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 2 из 4</div>
+    <div class="place">Čukarica, Banovo brdo, Nikolaja Gogolja</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Banovo brdo, Centar, uknjižen</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-16" data-ppm="3317.4603174603176" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/banovo-brdo-dom-zdravlja-2-0-adaptibilan/5425647720706" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261207/m/banovo-brdo-dom-zdravlja-2-0-adaptibilan-5425647720706-71817947637.jpg')"><div class="tl"></div><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">209 000 € <small>3 317 €/м²</small></div>
+    <div class="meta">63 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 2 из 5</div>
+    <div class="place">Čukarica, Banovo brdo, Nikolaja Gogolja</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Banovo brdo, Dom zdravlja, 2.0, adaptibilan</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-16</div>
+  </div></a><a class="card" data-day="2026-12-13" data-ppm="3800.0" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/funkcionalan-dvosoban-stan-id157391/5425647416709" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261115/m/funkcionalan-dvosoban-stan-id157391-5425647416709-71817698969.jpg')"><div class="tl"></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">209 000 € <small>3 800 €/м²</small></div>
+    <div class="meta">55 м² · 2-комн.</div>
+    <div class="floor">🏢 Этаж 7 из 7</div>
+    <div class="place">Stari grad, Dom omladine, Dečanska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Funkcionalan dvosoban stan ID#157391</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-13</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="2702.3991832567635" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/dvosoban-stan-na-cukarici-53m225m2-terasa/5425647961671" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261110/m/dvosoban-stan-na-cukarici-53m225m2-terasa-5425647961671-71817631061.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">211 760 € <small>2 702 €/м²</small></div>
+    <div class="meta">78.36 м² · 2-комн.</div>
+    <div class="floor">🏢 Партер из 4</div>
+    <div class="place">Čukarica, Banovo brdo</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvosoban stan na Čukarici, 53m2+25m2 terasa</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14</div>
+  </div></a><a class="card" data-day="2026-12-18" data-ppm="2959.4594594594596" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/savski-venac-dedinje---mihaila-avramovica/5425647545231" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260818/m/savski-venac-dedinje---mihaila-avramovica-5425647545231-71816737544.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span></div>
+  <div class="body">
+    <div class="price">219 000 € <small>2 959 €/м²</small></div>
+    <div class="meta">74 м² · 3-комн.</div>
+    <div class="floor">🏢 Партер из 4</div>
+    <div class="place">Savski venac, Dedinje, Mihaila Avramovića</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Savski venac, Dedinje - Mihaila Avramovića</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-18</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="3590.1639344262294" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/dorcol-dva-stana-u-jednom-61m2-i-sprat-id2192/5425647411246" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260715/m/dorcol-61m2-i-sprat-id2192-5425647411246-71816401494.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">219 000 € <small>3 590 €/м²</small></div>
+    <div class="meta">61 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 1 из 2</div>
+    <div class="place">Stari grad, Dorćol, Cara Dušana</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dorčol,dva stana u jednom,61m2,I sprat ID#2192</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="3728.813559322034" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/gundulicev-venac-59m2-uknjizen/5425647588254" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261130/m/gundulicev-venac-59m2-uknjizen-5425647588254-71817871982.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">220 000 € <small>3 729 €/м²</small></div>
+    <div class="meta">59 м² · 2-комн.</div>
+    <div class="floor">🏢 Выс. партер из 5</div>
+    <div class="place">Stari grad, Dorćol, Gundulićev venac</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Gundulićev venac 59m2, uknjižen</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="2233.5359675785207" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/dvosoban-stan-na-cukarici-49m250m2-dvoristate/5425647961672" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261110/m/dvosoban-stan-na-cukarici-49m250m2-dvoristate-5425647961672-71817631073.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">220 450 € <small>2 234 €/м²</small></div>
+    <div class="meta">98.7 м² · 2-комн.</div>
+    <div class="floor">🏢 Партер из 4</div>
+    <div class="place">Čukarica, Banovo brdo</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvosoban stan na Čukarici, 49m2+50m2 dvorišta/tera</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14</div>
+  </div></a><a class="card" data-day="2026-12-16" data-ppm="3352.9411764705883" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/trosoban-stan-68-m-hitna-prodaja/5425647875700" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261105/m/trosoban-stan-68-m-hitna-prodaja-5425647875700-71817556973.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">228 000 € <small>3 353 €/м²</small></div>
+    <div class="meta">68 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 3 из 4</div>
+    <div class="place">Savski venac, Sarajevska, Sarajevska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Trosoban Stan | 68 m² | Hitna Prodaja</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-16<div class="also">то же объявление ещё на: <span class="dupe" role="link" tabindex="0" onclick="event.preventDefault();event.stopPropagation();window.open('https://www.halooglasi.com/nekretnine/prodaja-stanova/renoviran-3-0-stan-u-sarajevskoj-ulici-68m2/5425647284348','_blank','noopener')">halooglasi ↗</span></div></div>
+  </div></a><a class="card" data-day="2026-12-13" data-ppm="2416.6666666666665" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/izuzetno-povoljan-uknjizen-3-5-stan-terasa-25/5425644787532" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260403/m/centar-vojvode-milenka-3-5-96-m2-terasa-25-m2-5425644787532-71815300853.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span></div>
+  <div class="body">
+    <div class="price">232 000 € <small>2 417 €/м²</small></div>
+    <div class="meta">96 м² · 3.5-комн.</div>
+    <div class="floor">🏢 Этаж 3 из 3</div>
+    <div class="place">Savski venac, Centar, Vojvode Milenka</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Izuzetno povoljan uknjizen 3.5 stan, terasa 25 m2!</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-13</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="3000.0" href="https://www.4zida.rs/prodaja-stanova/banovo-brdo-cukarica-opstina-beograd/dvoiposoban-stan/6b1fccd27876ea5fa9042de9" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/kPQYuCM8Nk4RAnNAtuxkE0dM207niyo5qEUYc2MffGE/rs:fill:380:0:0/bG9jYWw6Ly8vNmIxZmNjZDI3ODc2ZWE1ZmE5MDQyZGU5L2M1MjUyYzM1ZTk.jpeg')"><div class="tl"></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span></div>
+  <div class="body">
+    <div class="price">234 000 € <small>3 000 €/м²</small></div>
+    <div class="meta">78 м² · 2.5-комн.</div>
+    <div class="floor">🏢 Этаж 6 из 6</div>
+    <div class="place">Banovo Brdo, Čukarica</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Dvoiposoban stan na prodaju, Požeška 80, 234.000€, 78m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-14 18:02<div class="also">то же объявление ещё на: <span class="dupe" role="link" tabindex="0" onclick="event.preventDefault();event.stopPropagation();window.open('https://www.halooglasi.com/nekretnine/prodaja-stanova/pozeska-dvoiposoban-78-m-terasa-uknjizen-cg/5425648134796','_blank','noopener')">halooglasi ↗</span></div></div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="3144.7368421052633" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/novogradnja-na-banovom-brdu-3-0-76m2/5425647996027" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261117/m/novogradnja-na-banovom-brdu-3-0-76m2-5425647996027-71817734304.jpg')"><div class="tl"></div></div>
+  <div class="body">
+    <div class="price">239 000 € <small>3 145 €/м²</small></div>
+    <div class="meta">76 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 1</div>
+    <div class="place">Čukarica, Banovo brdo</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Novogradnja Na Banovom Brdu 3.0, 76m2</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="2915.6626506024095" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/trosoban-stan-83-m2-u-centru-banovog-brda-dob/5425647951565" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261109/m/trosoban-stan-83-m-sa-dve-lodje-banovo-brdo-5425647951565-71817593803.jpg')"><div class="tl"></div><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">242 000 € <small>2 916 €/м²</small></div>
+    <div class="meta">83 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 1 из 7</div>
+    <div class="place">Čukarica, Banovo brdo</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Trosoban stan 83 m2 u centru Banovog brda.Dobar iz</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-14" data-ppm="2915.6626506024095" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/banovo-brdo-pozeska-83m2-id2611/5425647930058" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261105/m/banovo-brdo-pozeska-85m2-id2611-5425647930058-71817554252.jpg')"><div class="tl"></div><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">242 000 € <small>2 916 €/м²</small></div>
+    <div class="meta">83 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 1 из 6</div>
+    <div class="place">Čukarica, Banovo brdo, Požeška</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Banovo brdo, Požeška, 83m2 ID#2611</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-14</div>
+  </div></a><a class="card" data-day="2026-12-16" data-ppm="3261.7449664429532" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/3-0-karadjordjeva-centar-id2015/5425647928232" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261104/m/3-0-karadjordjeva-centar-id2015-5425647928232-71817547513.jpg')"><div class="tl"></div><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">243 000 € <small>3 262 €/м²</small></div>
+    <div class="meta">74.5 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 7 из 8</div>
+    <div class="place">Savski venac, Centar, Karađorđeva</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">3.0 Karađorđeva – Centar ID#2015</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-16</div>
+  </div></a><a class="card" data-day="2026-12-16" data-ppm="3521.7391304347825" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/cukarica-banovo-brdo---karposeva/5425647515147" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260812/m/cukarica-banovo-brdo---karposeva-5425647515147-71816672092.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">243 000 € <small>3 522 €/м²</small></div>
+    <div class="meta">69 м² · 3-комн.</div>
+    <div class="floor">🏢 Выс. партер из 4</div>
+    <div class="place">Čukarica, Banovo brdo, Karpoševa</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Čukarica, Banovo brdo - Karpoševa</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-16</div>
+  </div></a><a class="card" data-day="2026-12-16" data-ppm="3522.8260869565215" href="https://www.4zida.rs/prodaja-stanova/banovo-brdo-cukarica-opstina-beograd/trosoban-stan/6b22b141198f88775d03bbbd" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://resizer2.4zida.rs/mMUPKKqAGft05hK0WcUDhJR_mOQ9DoUjiX49RN5p0H4/rs:fill:380:0:0/bG9jYWw6Ly8vNmIyMmIxNDExOThmODg3NzVkMDNiYmJkLzQ2ZWUyMzA1MGI.jpeg')"><div class="tl"></div><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">243 075 € <small>3 523 €/м²</small></div>
+    <div class="meta">69 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 1 из 3</div>
+    <div class="place">Banovo Brdo, Čukarica</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Trosoban stan na prodaju, Vidakovićeva, 243.075€, 69m²</div>
+    <div class="foot">4zida · опубликовано 2026-12-16 22:41</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="2889.1509433962265" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/autokomanda-lux-trosoban-dupleks-84-80-m/5425648149936" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/autokomanda-lux-trosoban-dupleks-84-80-m-5425648149936-71818048665.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">245 000 € <small>2 889 €/м²</small></div>
+    <div class="meta">84.8 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 3 из 3</div>
+    <div class="place">Savski venac, Stadion Partizana, Dobropoljska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Autokomanda – LUX trosoban dupleks 84,80 m²</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="2938.706968933669" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/autokomanda-lux-trosoban-dupleks-83-37-m/5425648149636" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/autokomanda-lux-trosoban-dupleks-83-37-m-5425648149636-71818048963.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">245 000 € <small>2 939 €/м²</small></div>
+    <div class="meta">83.37 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 3 из 3</div>
+    <div class="place">Savski venac, Stadion Partizana, Dobropoljska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Autokomanda – LUX trosoban dupleks 83,37 m²</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="2891.2559990635605" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/autokomanda-lux-dupleks-85-43-m/5425648149743" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/autokomanda-lux-dupleks-85-43-m-5425648149743-71818048787.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">247 000 € <small>2 891 €/м²</small></div>
+    <div class="meta">85.43 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 3 из 3</div>
+    <div class="place">Savski venac, Autokomanda, Dobropoljska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Autokomanda – LUX dupleks 85,43 m² </div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="2974.1119807344976" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/autokomanda-lux-dupleks-83-05-m/5425648149742" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/autokomanda-lux-dupleks-83-05-m-5425648149742-71818048782.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">247 000 € <small>2 974 €/м²</small></div>
+    <div class="meta">83.05 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 3 из 3</div>
+    <div class="place">Savski venac, Autokomanda, Dobropoljska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Autokomanda – LUX dupleks 83,05 m² </div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-16" data-ppm="3036.5853658536585" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/banovo-brdo-golf-82m2-uknjizen-stan/5425646186815" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260219/m/banovo-brdo-golf-82m2-uknjizen-stan-5425646186815-71814771813.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">249 000 € <small>3 037 €/м²</small></div>
+    <div class="meta">82 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 5 из 5</div>
+    <div class="place">Čukarica, Golf, Izvorska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Banovo brdo, Golf, 82m2 ,uknjižen stan</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-16</div>
+  </div></a><a class="card" data-day="2026-12-17" data-ppm="2083.3333333333335" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/visegradska-vrh-investicija/5425646126720" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260413/m/visegradska-vrh-investicija-5425646126720-71815394214.jpg')"><div class="tl"></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">250 000 € <small>2 083 €/м²</small></div>
+    <div class="meta">120 м² · 5+-комн.</div>
+    <div class="floor">🏢 Этаж 7 из 7</div>
+    <div class="place">Savski venac, Višegradska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Višegradska, Vrh investicija</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-17</div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="3205.128205128205" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/banovo-brdo-dupleks-78m/5425648139769" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/banovo-brdo-dupleks-78m-5425648139769-71818030450.jpg')"><div class="tl"><span class="duplex" title="Дуплекс — квартира на двух уровнях"><svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+<rect x="2" y="2" width="24" height="24" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="2" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.8"/>
+<path d="M12 24h3.5v-3.3h3.5v-3.3h3.5v-3.4" fill="none" stroke="#facc15" stroke-width="2" stroke-linejoin="round"/>
+<text x="5" y="11" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">2</text>
+<text x="5" y="23" font-size="8" font-weight="700" fill="#fff" font-family="system-ui,sans-serif">1</text>
+</svg><b>дуплекс</b></span></div><span class="fl-ov fl-top"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#facc15"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#ffffff55"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Последний этаж</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">250 000 € <small>3 205 €/м²</small></div>
+    <div class="meta">78 м² · 3-комн.</div>
+    <div class="floor">🏢 Этаж 4 из 4</div>
+    <div class="place">Čukarica, Banovo brdo, Izvorska</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Banovo brdo, dupleks, 78m²</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-15</div>
+  </div></a><a class="card" data-day="2026-12-15" data-ppm="2840.909090909091" href="https://www.halooglasi.com/nekretnine/prodaja-stanova/gornji-dorcol-blizina-kalemegdana-4-0-88-usel/5425646974088" target="_blank" rel="noopener">
+  <div class="img" style="background-image:url('https://img.halooglasi.com//slike/oglasi/Thumbs/260401/m/gornji-dorcol-blizina-kalemegdana-4-0-88-usel-5425646974088-71815275047.jpg')"><div class="tl"></div><span class="fl-ov fl-ground"><svg viewBox="0 0 44 54" width="30" height="37" aria-hidden="true">
+<polygon points="3,19 22,4 41,19" fill="#ffffff55"/>
+<rect x="7" y="20" width="30" height="9" fill="#ffffff55"/><rect x="7" y="30" width="30" height="9" fill="#facc15"/>
+<line x1="0" y1="41" x2="44" y2="41" stroke="#fff" stroke-width="1.5"/>
+<rect x="7" y="43" width="30" height="9" fill="#ffffff55" stroke="#fff" stroke-dasharray="2 2" stroke-width=".8"/></svg><b>Приземье</b></span><span class="lift" title="Есть лифт"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+<rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#fff" stroke-width="1.8"/>
+<line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#fff" stroke-width="1.2"/>
+<polygon points="8,6.5 10.5,10 5.5,10" fill="#fff"/><polygon points="16,10 18.5,6.5 13.5,6.5" fill="#fff"/>
+</svg><b>лифт</b></span></div>
+  <div class="body">
+    <div class="price">250 000 € <small>2 841 €/м²</small></div>
+    <div class="meta">88 м² · 4-комн.</div>
+    <div class="floor">🏢 Партер из 4</div>
+    <div class="place">Stari grad, Dorćol, Blizina Kalemegdana</div>
+    <div class="title" lang="sr" title="заголовок объявления (оригинал)">Gornji Dorćol-blizina Kalemegdana, 4.0, 88-useljiv</div>
+    <div class="foot">halooglasi · опубликовано 2026-12-15</div>
+  </div></a></div>
+<script>const SHARE = 33.3;
+const cards = [...document.querySelectorAll('.card')], picker = document.getElementById('days');
+function show() {
+  const want = location.hash.slice(1) || picker?.dataset.open || 'all';
+  const on = cards.filter(c => want === 'all' || c.dataset.day === want);
+  cards.forEach(c => { c.hidden = !on.includes(c); c.classList.remove('cheap', 'dear'); c.querySelector('.tier')?.remove(); });
+  picker?.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.day === want));
+  const per = on.map(c => +c.dataset.ppm).filter(v => v).sort((x, y) => x - y), k = Math.round(per.length * SHARE / 100);
+  const n = {cheap: 0, dear: 0};
+  if (k) on.forEach(c => {
+    const v = +c.dataset.ppm, t = !v ? '' : v <= per[k - 1] ? 'cheap' : v >= per[per.length - k] ? 'dear' : '';
+    if (!t) return;
+    n[t]++; c.classList.add(t);
+    c.querySelector('.img').insertAdjacentHTML('beforeend', `<span class="badge tier ${t}-b">${t == 'cheap' ? 'дёшево' : 'дорого'} за м²</span>`);
+  });
+  const eur = v => Math.round(v).toLocaleString('ru-RU') + ' €/м²';
+  document.getElementById('cnt').textContent = `${on.length} объявл., новых: ${on.filter(c => c.classList.contains('new')).length}`;
+  document.getElementById('tiers').innerHTML = !k ? '' : ` · по цене за м²: <b style="color:var(--ok)">зелёные</b> — ${SHARE}% самых дешёвых ` +
+    `(${n.cheap} шт., до ${eur(per[k - 1])}), <b style="color:var(--bad)">красные</b> — ${SHARE}% самых дорогих (${n.dear} шт., от ${eur(per[per.length - k])})`;
+  document.getElementById('empty').hidden = on.length > 0;
+}
+picker?.addEventListener('click', e => { const b = e.target.closest('button'); if (b) location.hash = b.dataset.day; });
+addEventListener('hashchange', show);
+show();
+</script></body></html>
